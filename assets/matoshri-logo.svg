@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Matoshri Career Guidance Chatbot logo</title>
+  <desc id="desc">A teal and yellow career compass mark with the letter M.</desc>
+  <rect width="180" height="180" rx="42" fill="#102b2b"/>
+  <circle cx="90" cy="90" r="57" fill="none" stroke="#f2c14e" stroke-width="12"/>
+  <path d="M48 112V66h15l27 31 27-31h15v46h-16V90l-20 23H84L64 90v22H48z" fill="#fffdf8"/>
+  <path d="M128 35l-11 34 29-20-28 45" fill="none" stroke="#84c5be" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matoshri Career Guidance Chatbot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img class="brand-logo" src="./assets/matoshri-logo.svg" alt="Matoshri Career Guidance Chatbot logo" />
+          <div>
+            <strong>Matoshri Career</strong>
+            <small>AI Guidance App</small>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="dashboard" title="Dashboard">
+            <span>⌂</span>
+            <b>Dashboard</b>
+          </button>
+          <button class="nav-item" data-view="fields" title="Career Fields">
+            <span>▦</span>
+            <b>Career Fields</b>
+          </button>
+          <button class="nav-item" data-view="opportunities" title="Opportunities">
+            <span>✦</span>
+            <b>Opportunities</b>
+          </button>
+          <button class="nav-item" data-view="guidance" title="Guidance Chat">
+            <span>◌</span>
+            <b>Guidance</b>
+          </button>
+        </nav>
+
+        <div class="profile">
+          <span class="avatar">विद्या</span>
+          <div>
+            <strong>Student Mode</strong>
+            <small>Class 10-12 / Degree</small>
+          </div>
+        </div>
+        <address class="contact-card">
+          <strong>Matoshri Guidance Center</strong>
+          <span>Pune - 412201</span>
+          <a href="tel:7744086824">7744086824</a>
+          <a href="tel:8855972005">8855972005</a>
+        </address>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Personal career guidance</p>
+            <h1 id="pageTitle">तुमच्या भविष्यासाठी योग्य दिशा</h1>
+          </div>
+          <div class="search">
+            <span>⌕</span>
+            <input id="careerSearch" type="search" placeholder="Career, course किंवा skill शोधा" />
+          </div>
+        </header>
+
+        <section class="view active" id="dashboard">
+          <div class="hero">
+            <div class="hero-copy">
+              <p class="tag">AI + Counselling + Career Roadmap</p>
+              <p class="app-name">Matoshri Career Guidance Chatbot</p>
+              <h2>तुमची आवड, कौशल्ये आणि गुण यावर आधारित career path निवडा.</h2>
+              <p>
+                Matoshri Career Guidance Chatbot विद्यार्थ्यांना career fields, course options, exams,
+                skills आणि personalized मार्गदर्शन एका ठिकाणी देते.
+              </p>
+              <div class="hero-actions">
+                <button class="primary" data-jump="guidance">Chatbot सुरू करा</button>
+                <button class="secondary" data-jump="fields">Career fields पाहा</button>
+              </div>
+            </div>
+            <img src="./assets/students-guidance.png" alt="Students using a career guidance app" />
+          </div>
+
+          <div class="stats-row">
+            <article>
+              <strong>24x7</strong>
+              <span>मार्गदर्शन उपलब्ध</span>
+            </article>
+            <article>
+              <strong>30+</strong>
+              <span>career directions</span>
+            </article>
+            <article>
+              <strong>3 step</strong>
+              <span>interest → match → plan</span>
+            </article>
+          </div>
+
+          <div class="section-head">
+            <h3>Smart guidance features</h3>
+            <button class="text-button" data-jump="guidance">assessment सुरू करा</button>
+          </div>
+          <div class="feature-band">
+            <article>
+              <span class="feature-icon teal">A</span>
+              <h4>Interest Assessment</h4>
+              <p>आवड, subjects, personality आणि work style समजून career match.</p>
+            </article>
+            <article>
+              <span class="feature-icon blue">S</span>
+              <h4>Skill Gap Finder</h4>
+              <p>निवडलेल्या career साठी कोणती skills शिकायची ते स्पष्ट करते.</p>
+            </article>
+            <article>
+              <span class="feature-icon yellow">R</span>
+              <h4>Roadmap Builder</h4>
+              <p>10वी, 12वी किंवा degree नंतर course, exam आणि next steps.</p>
+            </article>
+            <article>
+              <span class="feature-icon green">M</span>
+              <h4>Mentor Support</h4>
+              <p>गरज असल्यास contact number वरून guidance center शी संपर्क.</p>
+            </article>
+          </div>
+
+          <div class="section-head">
+            <h3>आजपासून काय करू शकता?</h3>
+            <button class="text-button" data-jump="opportunities">संधी पाहा</button>
+          </div>
+          <div class="quick-grid">
+            <article class="quick-card teal">
+              <span>01</span>
+              <h4>Interest test</h4>
+              <p>तुम्हाला कोणत्या प्रकारचे काम आवडते ते ओळखा.</p>
+            </article>
+            <article class="quick-card yellow">
+              <span>02</span>
+              <h4>Career match</h4>
+              <p>आवड आणि skills नुसार योग्य career shortlist करा.</p>
+            </article>
+            <article class="quick-card blue">
+              <span>03</span>
+              <h4>Action plan</h4>
+              <p>Course, exam, skill आणि next step स्पष्ट करा.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="fields">
+          <div class="split-layout">
+            <div>
+              <p class="eyebrow">Career चे क्षेत्र</p>
+              <h2>प्रत्येक विद्यार्थ्यासाठी एकच career योग्य नसते.</h2>
+              <p class="lead">
+                Science, Commerce, Arts, Technology, Design, Healthcare आणि Government
+                या क्षेत्रांमध्ये वेगवेगळ्या दिशा असतात. खालील cards मधून तुमचे क्षेत्र निवडा.
+              </p>
+            </div>
+            <div class="photo-panel field-photo">
+              <div>
+                <strong>Explore your field</strong>
+                <span>Skills • Courses • Exams • Jobs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-grid" id="fieldGrid"></div>
+        </section>
+
+        <section class="view" id="opportunities">
+          <div class="section-head large">
+            <div>
+              <p class="eyebrow">Career च्या संधी</p>
+              <h2>नवीन skills मुळे संधी वेगाने बदलत आहेत.</h2>
+            </div>
+            <select id="streamFilter" aria-label="Filter by stream">
+              <option value="all">सर्व stream</option>
+              <option value="science">Science</option>
+              <option value="commerce">Commerce</option>
+              <option value="arts">Arts</option>
+              <option value="tech">Technology</option>
+            </select>
+          </div>
+
+          <div class="opportunity-wrap">
+            <div class="opportunity-list" id="opportunityList"></div>
+            <aside class="roadmap">
+              <div class="photo-panel roadmap-photo">
+                <div>
+                  <strong>Career Roadmap</strong>
+                  <span>10वी / 12वी / Graduation नंतर</span>
+                </div>
+              </div>
+              <h3>मार्गदर्शनाची 4 पावले</h3>
+              <ol>
+                <li>तुमची आवड आणि strengths लिहा</li>
+                <li>3 career options shortlist करा</li>
+                <li>course, exam आणि fees तपासा</li>
+                <li>mentor/counsellor सोबत final plan करा</li>
+              </ol>
+            </aside>
+          </div>
+
+          <div class="guidance-library">
+            <div class="section-head">
+              <h3>Career guidance माहिती</h3>
+              <span class="library-note">Courses • Exams • Skills • Salary direction</span>
+            </div>
+            <div class="library-grid" id="guidanceLibrary"></div>
+          </div>
+        </section>
+
+        <section class="view" id="guidance">
+          <div class="chat-layout">
+            <div class="coach-card">
+              <p class="eyebrow">AI Career Chatbot</p>
+              <h2>तुमचा personal career guide</h2>
+              <p>
+                खाली तुमची आवड, वर्ग, subjects किंवा confusion लिहा. Chatbot तुम्हाला
+                career direction, skills आणि next steps सुचवेल.
+              </p>
+              <div class="suggestions">
+                <button data-question="मला computer आवडतो पण coding कठीण वाटते">Computer आवडतो</button>
+                <button data-question="मला drawing आणि design आवडते">Design आवडते</button>
+                <button data-question="मला लोकांशी बोलणे आणि business आवडतो">Business आवडतो</button>
+              </div>
+              <div class="mini-assessment">
+                <h3>Quick assessment</h3>
+                <label>
+                  आवडते क्षेत्र
+                  <select id="interestSelect">
+                    <option value="tech">Technology / Computer</option>
+                    <option value="design">Design / Creative</option>
+                    <option value="medical">Medical / Biology</option>
+                    <option value="business">Business / Commerce</option>
+                    <option value="government">Government / Public Service</option>
+                  </select>
+                </label>
+                <label>
+                  तुमची ताकद
+                  <select id="strengthSelect">
+                    <option value="problem">Problem solving</option>
+                    <option value="communication">Communication</option>
+                    <option value="creativity">Creativity</option>
+                    <option value="care">Helping people</option>
+                    <option value="discipline">Discipline</option>
+                  </select>
+                </label>
+                <button id="assessmentBtn" type="button">माझा roadmap दाखवा</button>
+              </div>
+            </div>
+
+            <div class="chat-window">
+              <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                  नमस्कार! तुमची आवड, class/stream आणि strong subjects सांगा. मी career दिशा सुचवतो.
+                </div>
+              </div>
+              <form class="chat-input" id="chatForm">
+                <input id="chatInput" type="text" placeholder="उदा. मला Biology आवडते पण NEET बद्दल गोंधळ आहे" />
+                <button type="submit">पाठवा</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <footer class="app-footer">
+          <img src="./assets/matoshri-logo.svg" alt="" />
+          <div>
+            <strong>Matoshri Career Guidance Chatbot</strong>
+            <span>Pune - 412201 • Contact: 7744086824 / 8855972005</span>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
